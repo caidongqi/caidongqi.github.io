@@ -140,6 +140,7 @@ I hold weekly office hours for course learning, academic research, and career pl
 - Haorui Jia*, NJU Master Candidate (2026-present). Cosupervised with Zhenshan Bing.
 - Zhenyan Lu*, BUPT PhD Candidate (2025-present). Co-supervised with Mengwei Xu.
 - Haoze Qian*, BUPT PhD Candidate (2025-present). Co-supervised with Mengwei Xu.
+- Longxi Gao*, BUPT PhD Candidate (2025-present). Co-supervised with Mengwei Xu.
 - Yifan Duan*, BUPT Master Candidate (2024-present).  Co-supervised with Mengwei Xu.
 
 Please note that, due to limited time and space, I am rarely able to take on lower-year undergraduates (first and second year) from outside Nanjing University. 
